@@ -1,7 +1,7 @@
 # turnos-api-mongo
 
 API REST de turnos para negocios de servicios, hecha con **Node.js, TypeScript, Express y MongoDB**.
-Es un proyecto chico de práctica: el mismo dominio que resuelvo en producción con PostgreSQL
+Proyecto de referencia público: el mismo dominio que resuelvo en producción con PostgreSQL
 (agenda por profesional, sin turnos duplicados, datos separados por negocio), modelado esta vez con documentos.
 
 ## Qué muestra
